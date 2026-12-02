@@ -145,6 +145,7 @@ import de.openindex.zugferd.zugferd_manager.generated.resources.AppCreateTradeAg
 import de.openindex.zugferd.zugferd_manager.generated.resources.Res
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import de.openindex.zugferd.zugferd_manager.generated.resources.AppCreateTradeAgreementBuyerReference
 
 /**
  * Main view of the create section.
@@ -497,7 +498,7 @@ private fun DetailsView(state: CreateSectionState) {
 }
 
 /**
- * Form for trade agreement data (sender, receiver, buyer reference)
+ * Form for trade agreement data (sender, receiver, buyer order reference, buyer reference)
  */
 @Composable
 @OptIn(ExperimentalFoundationApi::class)
@@ -575,15 +576,36 @@ private fun ColumnScope.TradeAgreementForm(
             .fillMaxWidth(),
     )
 
-    TextField(
-        label = Res.string.AppCreateTradeAgreementBuyerOrderReference,
-        value = state.buyerOrderReference,
-        requiredIndicator = false,
-        onValueChange = {
-            state.buyerOrderReference = it
-        },
-        modifier = Modifier.fillMaxWidth(),
-    )
+    Row(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        modifier = Modifier
+            .fillMaxWidth(),
+    ) {
+        TextField(
+            label = Res.string.AppCreateTradeAgreementBuyerOrderReference,
+            value = state.buyerOrderReference,
+            requiredIndicator = false,
+            onValueChange = {
+                state.buyerOrderReference = it
+            },
+            modifier = Modifier
+                .weight(0.5f, true),
+        )
+
+        TextField(
+            label = Res.string.AppCreateTradeAgreementBuyerReference,
+            value = state.buyerReference,
+            requiredIndicator = false,
+            onValueChange = {
+                state.buyerReference = it
+            },
+            modifier = Modifier
+                .weight(0.5f, true),
+        )
+
+        // HACK: Show hidden button to ensure equal width of input fields.
+        InvisibleButton()
+    }
 }
 
 /**

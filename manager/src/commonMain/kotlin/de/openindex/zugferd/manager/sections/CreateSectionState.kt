@@ -251,6 +251,13 @@ class CreateSectionState : SectionState() {
                 buyerOrderReference = value
             )
         }
+    var buyerReference: String
+        get() = _invoice.value.buyerReference
+        set(value) {
+            _invoice.value = _invoice.value.copy(
+                buyerReference = value
+            )
+        }
     var invoiceItems: List<Item>
         get() = _invoice.value.items.sortedBy { it._uid }
         set(value) {

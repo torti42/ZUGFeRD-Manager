@@ -60,13 +60,28 @@ fun Invoice.build(method: PaymentMethod): _Invoice =
         .setNumber(number)
         .setIssueDate(issueDate.toJavaDate())
         .setDueDate(dueDate.toJavaDate())
-        .setDeliveryDate(deliveryDate?.toJavaDate())
+        .let { invoice ->
+            if (deliveryDate == null || "".equals(deliveryDate)) {
+                if (deliveryStartDate != null && !"".equals(deliveryStartDate)) {
+                    invoice.setDeliveryDate(deliveryStartDate.toJavaDate())
+                }
+            } else {
+                invoice.setDeliveryDate(deliveryDate.toJavaDate())
+            }
+            invoice
+        }
         .setDetailedDeliveryPeriod(deliveryStartDate?.toJavaDate(), deliveryEndDate?.toJavaDate())
         .let { invoice ->
             if (buyerOrderReference.isNotBlank()) {
-                invoice.setBuyerOrderReferencedDocumentID(
-                    buyerOrderReference.trim()
+                invoice.setBuyerOrderReferencedDocument(
+                    ReferencedDocument(buyerOrderReference.trim())
                 )
+            }
+            invoice
+        }
+        .let { invoice ->
+            if (buyerReference.isNotBlank()) {
+                invoice.setReferenceNumber(buyerReference.trim())
             }
             invoice
         }
