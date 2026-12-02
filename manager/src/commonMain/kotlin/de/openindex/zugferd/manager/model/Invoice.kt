@@ -51,6 +51,9 @@ data class Invoice(
     // BT-13 - Purchase order reference
     val buyerOrderReference: String = "",
 
+    // BT-10 - Buyer reference ("Leitweg-ID")
+    val buyerReference: String = "",
+
     val currency: String? = null,
     val items: List<Item> = listOf(),
 )
