@@ -14,8 +14,8 @@ Diese Version ist als Clone der Originalversion von OpenIndex entstanden, um ein
 | Windows                                                                 | Windows ARM64                                                             |
 |-------------------------------------------------------------------------|---------------------------------------------------------------------------|
 | <img src="./share/os-logos/windows.png" width="100" alt="Windows">      | <img src="./share/os-logos/windows.png" width="90" alt="Windows ARM64">   |
-| [EXE-Installer](https://github.com/torti42/ZUGFeRD-Manager/releases/download/v1.4.0/ZUGFeRD-Manager-1.4.0-windows-x64.exe)<br>(x86_64) | [EXE-Installer](https://github.com/torti42/ZUGFeRD-Manager/releases/download/v1.4.0/ZUGFeRD-Manager-1.4.0-windows-arm64.exe)<br>(aarch64) |
-| [ZIP-Archiv](https://github.com/torti42/ZUGFeRD-Manager/releases/download/v1.4.0/ZUGFeRD-Manager-1.4.0-windows-x64.zip)<br>(x86_64)    | [ZIP-Archiv](https://github.com/torti42/ZUGFeRD-Manager/releases/download/v1.4.0/ZUGFeRD-Manager-1.4.0-windows-arm64.zip)<br>(aarch64)    |                                                                                     
+| [EXE-Installer](https://github.com/torti42/ZUGFeRD-Manager/releases/download/v1.4.1/ZUGFeRD-Manager-1.4.1-windows-x64.exe)<br>(x86_64) | [EXE-Installer](https://github.com/torti42/ZUGFeRD-Manager/releases/download/v1.4.1/ZUGFeRD-Manager-1.4.1-windows-arm64.exe)<br>(aarch64) |
+| [ZIP-Archiv](https://github.com/torti42/ZUGFeRD-Manager/releases/download/v1.4.1/ZUGFeRD-Manager-1.4.1-windows-x64.zip)<br>(x86_64)    | [ZIP-Archiv](https://github.com/torti42/ZUGFeRD-Manager/releases/download/v1.4.0/ZUGFeRD-Manager-1.4.1-windows-arm64.zip)<br>(aarch64)    |                                                                                     
 
 Ältere Versionen sind in der [Release-Übersicht](https://github.com/torti42/ZUGFeRD-Manager/releases) zu finden.
 
