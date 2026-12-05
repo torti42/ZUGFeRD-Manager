@@ -62,8 +62,8 @@ fun Invoice.build(method: PaymentMethod): _Invoice =
         .setDueDate(dueDate.toJavaDate())
         .let { invoice ->
             if (deliveryDate == null || "".equals(deliveryDate)) {
-                if (deliveryStartDate != null && !"".equals(deliveryStartDate)) {
-                    invoice.setDeliveryDate(deliveryStartDate.toJavaDate())
+                if (deliveryEndDate != null && !"".equals(deliveryEndDate)) {
+                    invoice.setDeliveryDate(deliveryEndDate.toJavaDate())
                 }
             } else {
                 invoice.setDeliveryDate(deliveryDate.toJavaDate())
