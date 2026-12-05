@@ -4,7 +4,7 @@
 
 🇩🇪 Dies ist eine kostenfreie Desktop-Anwendung für Windows, MacOS & Linux zur Erstellung und Überprüfung von E-Rechnungen im ZUGFeRD-Format.
 
-Diese Version ist als Clone der Originalversion von OpenIndex entstanden, um einige Features hinzuzufügen - zum Beispiel die Angabe einer Bestellnummer.
+Diese Version ist als Clone der Originalversion von OpenIndex entstanden, um einige Features hinzuzufügen - zum Beispiel die Angabe einer Bestellnummer (BT-13) sowie der Leitweg-ID (BT-10).
 
 🇺🇸 This is a free desktop application for Windows, MacOS & Linux, that creates and validates ZUGFeRD invoices. Please scroll down for information about development in English language.
 
