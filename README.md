@@ -22,7 +22,7 @@ Diese Version ist als Clone der Originalversion von OpenIndex entstanden, um ein
 
 ## Zielgruppe
 
-Die Anwendung richtet sich an **kleine** Unternehmen, die eine einfache und möglichst unkomplizierte Lösung benötigen, um ab 2025 mit E-Rechnungen umgehen zu können.
+Die Anwendung richtet sich an **kleine** Unternehmen, die eine einfache und möglichst unkomplizierte Lösung benötigen, um ab Januar 2027 mit E-Rechnungen umgehen zu können.
 
 
 ## Wie erstellt man eine ZUGFeRD-Rechnung?
@@ -73,6 +73,8 @@ Die Software steht kostenfrei unter den Bedingungen der [Apache License 2.0](htt
 
 Wenn beim Erzeugen der e-Rechnung kein Lieferdatum angegeben wird, sondern nur "Start der Leistung" und "Ende der Leistung", können manche Validierer die Fehlermeldung ausgeben, dass das folgende Feld im XML fehlt:
 ```XPath: /rsm:CrossIndustryInvoice/rsm:SupplyChainTradeTransaction[1]/ram:ApplicableHeaderTradeDelivery[1]```
+
+Dies wird ab Version v1.4.1 dadurch verhindert, dass als Lieferdatum standardmäßig das "Ende der Leistung" gesetzt wird.
 
 ## 🇺🇸 Information about development 🇺🇸
 
